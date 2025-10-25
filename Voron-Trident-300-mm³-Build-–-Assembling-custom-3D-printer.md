@@ -1,4 +1,4 @@
-Voron Trident 300 mm³ Build – Assembling custom 3D printer
+
 
 Siva Sundar – Maker, Innovator, and 3D Printing Enthusiast
 Turning curiosity into creation, I explore the frontiers of engineering and design while inspiring the next generation of young makers.
